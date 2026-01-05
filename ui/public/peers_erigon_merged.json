@@ -1,0 +1,902 @@
+[
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Germany",
+    "region": "Bavaria",
+    "city": "Nuremberg",
+    "lat": 49.4423,
+    "lon": 11.0191
+  },
+  {
+    "client": "Geth/v1.13.14-stable-2bd6bd01/linux-amd64/go1.21.8",
+    "clientName": "Geth",
+    "clientVersion": "v1.13.14-stable-2bd6bd01",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "The Netherlands",
+    "region": "South Holland",
+    "city": "Rotterdam",
+    "lat": 51.8883,
+    "lon": 4.4825
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Germany",
+    "region": "Hesse",
+    "city": "Limburg an der Lahn",
+    "lat": 50.3986,
+    "lon": 8.07958
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.018,
+    "lon": -77.539
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Reston",
+    "lat": 38.958,
+    "lon": -77.3592
+  },
+  {
+    "client": "besu/linea-besu-edge-ap-southeast-1-0/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "linea-besu-edge-ap-southeast-1-0",
+    "country": "Singapore",
+    "region": "Central Singapore",
+    "city": "Singapore",
+    "lat": 1.28009,
+    "lon": 103.851
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "The Netherlands",
+    "region": "North Holland",
+    "city": "Amsterdam",
+    "lat": 52.3759,
+    "lon": 4.8975
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Illinois",
+    "city": "Chicago",
+    "lat": 41.8835,
+    "lon": -87.6305
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "Japan",
+    "region": "Tokyo",
+    "city": "Shinagawa",
+    "lat": 35.6092,
+    "lon": 139.73
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Nebraska",
+    "city": "Omaha",
+    "lat": 41.2377,
+    "lon": -95.9998
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Germany",
+    "region": "Hesse",
+    "city": "Limburg an der Lahn",
+    "lat": 50.3986,
+    "lon": 8.07958
+  },
+  {
+    "client": "erigon/v2.61.3-76181961/linux-amd64/go1.22.12",
+    "clientName": "Erigon",
+    "clientVersion": "v2.61.3-76181961",
+    "country": "Singapore",
+    "region": "Central Singapore",
+    "city": "Singapore",
+    "lat": 1.27994,
+    "lon": 103.849
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Warrenton",
+    "lat": 38.7135,
+    "lon": -77.7953
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Singapore",
+    "region": "Central Singapore",
+    "city": "Singapore",
+    "lat": 1.30125,
+    "lon": 103.798
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "Japan",
+    "region": "Tokyo",
+    "city": "Shinagawa",
+    "lat": 35.6092,
+    "lon": 139.73
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "The Netherlands",
+    "region": "North Holland",
+    "city": "Amsterdam",
+    "lat": 52.364,
+    "lon": 4.8913
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Germany",
+    "region": "State of Berlin",
+    "city": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "United Kingdom",
+    "region": "England",
+    "city": "Stockport",
+    "lat": 53.4421,
+    "lon": -2.1536
+  },
+  {
+    "client": "Geth/v1.16.5-stable-dd39abb1/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-dd39abb1",
+    "country": "Finland",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "lat": 60.1719,
+    "lon": 24.9347
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "Geth/v1.13.14-stable-2bd6bd01/linux-amd64/go1.21.8",
+    "clientName": "Geth",
+    "clientVersion": "v1.13.14-stable-2bd6bd01",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.018,
+    "lon": -77.539
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.10",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Georgia",
+    "city": "Cartersville",
+    "lat": 34.1825,
+    "lon": -84.8247
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Finland",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "lat": 60.1719,
+    "lon": 24.9347
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Finland",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "lat": 60.1719,
+    "lon": 24.9347
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "Geth/v1.16.7-stable-3f23560a/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-3f23560a",
+    "country": "United States",
+    "region": "Washington",
+    "city": "Kent",
+    "lat": 47.3798,
+    "lon": -122.2893
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.018,
+    "lon": -77.539
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Japan",
+    "region": "Tokyo",
+    "city": "Tokyo",
+    "lat": 35.6895,
+    "lon": 139.692
+  },
+  {
+    "client": "Geth/v1.12.0-stable-e501b3b0/linux-amd64/go1.20.3",
+    "clientName": "Geth",
+    "clientVersion": "v1.12.0-stable-e501b3b0",
+    "country": "Germany",
+    "region": "Hesse",
+    "city": "Frankfurt am Main",
+    "lat": 50.1109,
+    "lon": 8.68213
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Reston",
+    "lat": 38.9609,
+    "lon": -77.3429
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "United States",
+    "region": "Oregon",
+    "city": "Portland",
+    "lat": 45.5235,
+    "lon": -122.676
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "California",
+    "city": "San Jose",
+    "lat": 37.3388,
+    "lon": -121.8916
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Czechia",
+    "region": "Kraj Vyso\u010dina",
+    "city": "M\u011b\u0159\u00edn",
+    "lat": 49.3901,
+    "lon": 15.8843
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/windows-amd64/go1.25.1",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "United States",
+    "region": "Florida",
+    "city": "Tampa",
+    "lat": 28.0109,
+    "lon": -82.4948
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.018,
+    "lon": -77.539
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Germany",
+    "region": "Hesse",
+    "city": "Frankfurt am Main",
+    "lat": 50.1162,
+    "lon": 8.6693
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/windows-amd64/go1.25.1",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "United States",
+    "region": "Florida",
+    "city": "Tampa",
+    "lat": 28.0109,
+    "lon": -82.4948
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "Germany",
+    "region": "Hesse",
+    "city": "Fechenheim",
+    "lat": 50.121,
+    "lon": 8.747
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.25.1",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "Hong Kong",
+    "region": "Kowloon",
+    "city": "Hong Kong",
+    "lat": 22.3193,
+    "lon": 114.169
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Sweden",
+    "region": "Stockholm",
+    "city": "Stockholm",
+    "lat": 59.3293,
+    "lon": 18.0686
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Germany",
+    "region": "Baden-Wurttemberg",
+    "city": "Karlsruhe",
+    "lat": 49.0291,
+    "lon": 8.35696
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Japan",
+    "region": "Tokyo",
+    "city": "Tokyo",
+    "lat": 35.6893,
+    "lon": 139.6899
+  },
+  {
+    "client": "besu/linea-besu-edge-us-east-2-new-0/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "linea-besu-edge-us-east-2-new-0",
+    "country": "United States",
+    "region": "Ohio",
+    "city": "Dublin",
+    "lat": 40.0992,
+    "lon": -83.1141
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Finland",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "lat": 60.1719,
+    "lon": 24.9347
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Finland",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "lat": 60.1719,
+    "lon": 24.9347
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Germany",
+    "region": "Hesse",
+    "city": "Frankfurt am Main",
+    "lat": 50.1162,
+    "lon": 8.6693
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Ohio",
+    "city": "Dublin",
+    "lat": 40.0992,
+    "lon": -83.1141
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Finland",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "lat": 60.1719,
+    "lon": 24.9347
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Florida",
+    "city": "Windermere",
+    "lat": 28.4986,
+    "lon": -81.5353
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Ireland",
+    "region": "Leinster",
+    "city": "Dublin",
+    "lat": 53.3498,
+    "lon": -6.26031
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Israel",
+    "region": "Central District",
+    "city": "Qalansawe",
+    "lat": 32.2822,
+    "lon": 34.988
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Texas",
+    "city": "Dallas",
+    "lat": 32.7767,
+    "lon": -96.797
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "United States",
+    "region": "New York",
+    "city": "New York",
+    "lat": 40.7157,
+    "lon": -74
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/windows-amd64/go1.25.1",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "United States",
+    "region": "Florida",
+    "city": "Tampa",
+    "lat": 28.0109,
+    "lon": -82.4948
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.0438,
+    "lon": -77.4874
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Ireland",
+    "region": "Munster",
+    "city": "Cork",
+    "lat": 51.8755,
+    "lon": -8.493
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "United States",
+    "region": "California",
+    "city": "Los Angeles",
+    "lat": 34.0544,
+    "lon": -118.244
+  },
+  {
+    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.2",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Germany",
+    "region": "Hesse",
+    "city": "Frankfurt am Main",
+    "lat": 50.1109,
+    "lon": 8.68213
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "Norway",
+    "region": "Oslo County",
+    "city": "Oslo",
+    "lat": 59.9266,
+    "lon": 10.752
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
+    "clientName": "Besu",
+    "clientVersion": "v25.11.0-linea4.1",
+    "country": "The Netherlands",
+    "region": "North Holland",
+    "city": "Haarlem",
+    "lat": 52.3907,
+    "lon": 4.66555
+  },
+  {
+    "client": "Geth/v1.16.5-stable-dd39abb1/linux-amd64/go1.24.0",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-dd39abb1",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.25.4",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "Germany",
+    "region": "Hesse",
+    "city": "Fechenheim",
+    "lat": 50.121,
+    "lon": 8.747
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Ashburn",
+    "lat": 39.018,
+    "lon": -77.539
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.25.3",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "United Kingdom",
+    "region": "England",
+    "city": "London",
+    "lat": 51.5072,
+    "lon": -0.127586
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "United States",
+    "region": "Virginia",
+    "city": "Sterling",
+    "lat": 39.0024,
+    "lon": -77.4269
+  },
+  {
+    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.7-stable-b9f3a3d9",
+    "country": "United States",
+    "region": "Arizona",
+    "city": "Phoenix",
+    "lat": 33.4532,
+    "lon": -112.0748
+  },
+  {
+    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.9",
+    "clientName": "Geth",
+    "clientVersion": "v1.16.5-stable-737ffd1b",
+    "country": "Germany",
+    "region": "Saxony",
+    "city": "Falkenstein",
+    "lat": 50.4777,
+    "lon": 12.3649
+  },
+  {
+    "client": "erigon/v3.3.0-a0c55b44/linux-amd64/go1.24.11",
+    "clientName": "Erigon",
+    "clientVersion": "v3.3.0-a0c55b44",
+    "country": "Sweden",
+    "region": "Stockholm",
+    "city": "Stockholm",
+    "lat": 59.3293,
+    "lon": 18.0686
+  }
+]
