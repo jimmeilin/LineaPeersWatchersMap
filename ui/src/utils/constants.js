@@ -47,13 +47,5 @@ export const HEATMAP_CONFIG = {
 const API_BASE_URL = (import.meta.env?.VITE_API_BASE_URL || '').replace(/\/$/, '')
 
 export const API_ENDPOINTS = {
-  // Default (current view)
-  staticNodes: `${API_BASE_URL}/peers_erigon_merged.json`,
-  // Alternative snapshot (previous enrichment)
-  staticNodesAlt: `${API_BASE_URL}/peers_new.json`,
-  // List of available static sources
-  staticNodeSources: [
-    { key: 'erigon', url: `${API_BASE_URL}/peers_erigon_new.json` },
-    // { key: 'primary', url: `${API_BASE_URL}/peers_new.json` }
-  ]
+  staticNodes: `${API_BASE_URL}/peers_erigon_merged.json`
 }
