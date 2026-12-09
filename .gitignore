@@ -24,3 +24,6 @@ dist-ssr
 *.sln
 *.sw?
 **/node_modules
+
+# Raw peer data (contains IPs and enodes)
+backend/data/
