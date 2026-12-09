@@ -73,16 +73,9 @@ export function useNodes() {
       const res = await fetch(API_ENDPOINTS.staticNodes)
       const data = await res.json()
       
-      const usedIPs = new Set()
       const processedNodes = []
 
       data.forEach(node => {
-        if (usedIPs.has(node.ip)) {
-          console.log(`Skipping duplicate static node IP: ${node.ip}`)
-          return
-        }
-        usedIPs.add(node.ip)
-
         const processedNode = processNode(node)
         if (processedNode) {
           processedNodes.push(processedNode)
