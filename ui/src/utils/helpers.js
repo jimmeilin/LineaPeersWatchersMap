@@ -1,6 +1,5 @@
 import L from 'leaflet'
 import { CLIENT_CONFIG } from './constants'
-import { ref, computed } from 'vue'
 
 export function simplifyClientVersion(full) {
   const match = full.match(/([a-zA-Z]+)\/?v?([\d.]+)/)
@@ -57,22 +56,3 @@ export function createNodePopup(node) {
     </div>
   `
 }
-
-export function debounce(fn, delay) {
-  let timeoutId
-  return function (...args) {
-    clearTimeout(timeoutId)
-    timeoutId = setTimeout(() => fn.apply(this, args), delay)
-  }
-}
-
-export function throttle(fn, limit) {
-  let inThrottle
-  return function (...args) {
-    if (!inThrottle) {
-      fn.apply(this, args)
-      inThrottle = true
-      setTimeout(() => inThrottle = false, limit)
-    }
-  }
-} 

@@ -17,28 +17,29 @@
     <!-- Hero Map Section -->
     <section class="map-hero">
       <MapView
+        :nodes="nodes"
         :filters="{ client: selectedClient, location: locationFilter }"
         :dark="isDark"
         :heatmap="isHeatmapEnabled"
-        @stats-updated="updateStats"
       />
       
       <!-- Floating Stats Overlay -->
       <div class="stats-overlay">
         <div class="stats-overlay__item stats-overlay__item--primary">
-          <span class="stats-overlay__value">{{ displayTotal }}</span>
+          <span class="stats-overlay__value">{{ stats.total }}</span>
           <span class="stats-overlay__label">Total Peers</span>
         </div>
         <div class="stats-overlay__divider"></div>
         <div class="stats-overlay__item">
-          <span class="stats-overlay__value">{{ displayCountries }}</span>
+          <span class="stats-overlay__value">{{ countryCount }}</span>
           <span class="stats-overlay__label">Countries</span>
         </div>
         <div class="stats-overlay__divider"></div>
         <div class="stats-overlay__item">
-          <span class="stats-overlay__value">{{ displayClients }}</span>
+          <span class="stats-overlay__value">{{ clientCount }}</span>
           <span class="stats-overlay__label">Clients</span>
         </div>
+        <!--
         <div class="stats-overlay__divider"></div>
         <div class="stats-overlay__item stats-overlay__item--tps">
           <span :class="['stats-overlay__value', 'stats-overlay__value--tps', { 'stats-overlay__value--flash': tpsFlash }]">
@@ -46,6 +47,7 @@
           </span>
           <span class="stats-overlay__label">TPS</span>
         </div>
+        -->
       </div>
 
       <!-- Map Controls -->
@@ -102,34 +104,33 @@
 </template>
 
 <script setup>
-import { ref, watch, computed, onMounted, onUnmounted } from 'vue'
+import { ref, watch, computed, onMounted } from 'vue'
 import MapView from '../components/MapView.vue'
 import ClientStatsCharts from '../components/ClientStatsCharts.vue'
 import LocationStatsChart from '../components/LocationStatsChart.vue'
+import { useNodes } from '../composables/useNodes'
 
 const isDark = ref(true)
 const selectedClient = ref('')
 const locationFilter = ref('')
-const stats = ref({ 
-  total: 0, 
-  live: 0, 
-  static: 0, 
-  clientCounts: {},
-  countryCounts: []
-})
 const isHeatmapEnabled = ref(true)
-const hasAnimatedOverlay = ref(false)
-const displayTotal = ref(0)
-const displayCountries = ref(0)
-const displayClients = ref(0)
-const tps = ref(0)
-const tpsFlash = ref(false)
-let tpsIntervalId = null
+const { nodes, stats, fetchStaticNodes } = useNodes()
+
+// Legacy TPS mock (commented out for now)
+// const tps = ref(0)
+// const tpsFlash = ref(false)
+// let tpsIntervalId = null
 
 // Computed stats for overlay
 const countryCount = computed(() => stats.value.countryCounts?.length || 0)
 const clientCount = computed(() => Object.keys(stats.value.clientCounts || {}).length)
 const statusDotClass = computed(() => stats.value.total > 0 ? 'status-dot--on' : 'status-dot--off')
+
+onMounted(() => {
+  fetchStaticNodes()
+  // updateMockTps()
+  // tpsIntervalId = setInterval(updateMockTps, 4000)
+})
 
 // Watch for dark mode changes and update body class
 watch(isDark, (newValue) => {
@@ -140,54 +141,16 @@ watch(isDark, (newValue) => {
   }
 })
 
-function updateStats(newStats) {
-  stats.value = newStats
-}
+// function updateMockTps() {
+//   const next = Number((0.5 + Math.random() * 5.5).toFixed(1))
+//   tps.value = next
+//   tpsFlash.value = true
+//   setTimeout(() => { tpsFlash.value = false }, 250)
+// }
 
-function animateCount(start, end, setter, duration = 600) {
-  const startTime = performance.now()
-  const easeOut = t => 1 - Math.pow(1 - t, 3)
-
-  const step = (now) => {
-    const elapsed = now - startTime
-    const progress = Math.min(elapsed / duration, 1)
-    const eased = easeOut(progress)
-    const value = Math.round(start + (end - start) * eased)
-    setter(value)
-    if (progress < 1) requestAnimationFrame(step)
-  }
-
-  requestAnimationFrame(step)
-}
-
-function updateMockTps() {
-  const next = Number((0.5 + Math.random() * 5.5).toFixed(1))
-  tps.value = next
-  tpsFlash.value = true
-  setTimeout(() => { tpsFlash.value = false }, 250)
-}
-
-onMounted(() => {
-  updateMockTps()
-  tpsIntervalId = setInterval(updateMockTps, 4000)
-})
-
-onUnmounted(() => {
-  if (tpsIntervalId) clearInterval(tpsIntervalId)
-})
-
-watch(
-  () => stats.value.total,
-  (total) => {
-    if (hasAnimatedOverlay.value) return
-    if (total <= 0) return
-
-    hasAnimatedOverlay.value = true
-    animateCount(0, total, v => displayTotal.value = v)
-    animateCount(0, countryCount.value, v => displayCountries.value = v)
-    animateCount(0, clientCount.value, v => displayClients.value = v)
-  }
-)
+// onUnmounted(() => {
+//   if (tpsIntervalId) clearInterval(tpsIntervalId)
+// })
 </script>
 
 <style>
