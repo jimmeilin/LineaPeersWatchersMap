@@ -10,7 +10,7 @@ if (!inputPath || !outputPath) {
   process.exit(1)
 }
 
-const PUBLIC_FIELDS = ['client', 'clientName', 'clientVersion', 'country', 'region', 'city', 'lat', 'lon']
+const PUBLIC_FIELDS = ['clientName', 'clientVersion', 'country', 'region', 'city', 'lat', 'lon']
 
 const peers = JSON.parse(fs.readFileSync(inputPath, 'utf-8'))
 const seenIps = new Set()

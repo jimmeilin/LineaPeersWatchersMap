@@ -13,7 +13,7 @@ if (!inputPath || !outputPath) {
 
 const CLIENT_PARSE = (clientStr = '') => {
   const lower = clientStr.toLowerCase()
-  const [nameRaw, versionRaw = 'Unknown'] = clientStr.split('/')
+  const versionRaw = clientStr.split('/').find(part => /^v?\d/.test(part)) || 'Unknown'
 
   if (lower.includes('geth')) return { clientName: 'Geth', clientVersion: versionRaw }
   if (lower.includes('besu')) return { clientName: 'Besu', clientVersion: versionRaw }
