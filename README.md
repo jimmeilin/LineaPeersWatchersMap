@@ -57,8 +57,15 @@ If you change the provider, also update `MAP_CONFIG.tileAttribution`. The provid
    * Parses the client name and version.
    * Gets the location of each IP in batches from `ip-api.com`.
    * Writes `ip, client, clientName, clientVersion, enode, country, region, city, lat, lon`.
-3. Optional: Merge many enriched files (for example, Besu and Erigon) into one snapshot. Put it in `ui/public/`.
-4. Set the snapshot file in `API_ENDPOINTS.staticNodes` in `ui/src/utils/constants.js`. The current file is `peers_erigon_merged.json`.
+3. Optional: Merge many enriched files (for example, Besu and Erigon) into one file.
+4. Make the file safe to publish. Do not put an enriched file in `ui/public/` directly, because it contains peer IPs and enodes.
+   ```bash
+   node backend/sanitize-peers.js <input_enriched.json> ui/public/<snapshot>.json
+   ```
+   The script keeps one entry for each IP. Then it removes the IP and the enode, and keeps only the client and location fields.
+5. Set the snapshot file in `API_ENDPOINTS.staticNodes` in `ui/src/utils/constants.js`. The current file is `peers_erigon_merged.json`.
+
+Vite serves all files in `ui/public/` to the public. Put only sanitized snapshots there.
 
 To load the JSON from a different host, set `VITE_API_BASE_URL`.
 
@@ -99,6 +106,7 @@ Vite writes the build to `ui/dist`.
 .
 ├── backend/
 │   ├── process-peers.js   # Enrich raw admin_peers data (main script)
+│   ├── sanitize-peers.js  # Remove IPs and enodes before publishing
 │   ├── enrich-peers.js    # Alternative enrichment script
 │   ├── data/              # Data files
 │   ├── controllers/       # Legacy API (not used by the hosted app)
@@ -108,7 +116,7 @@ Vite writes the build to `ui/dist`.
 │   ├── liveNodesState.js  # Legacy ethstats WebSocket client
 │   └── package.json
 ├── ui/
-│   ├── public/            # JSON snapshots, client icons, SEO files
+│   ├── public/            # Sanitized JSON snapshot, client icons, SEO files
 │   ├── src/
 │   │   ├── components/    # MapView, client and location charts
 │   │   ├── composables/   # useMap, useNodes
