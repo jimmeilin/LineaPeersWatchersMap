@@ -1,98 +1,122 @@
 # Linea Mainnet Peers Watcher Map
 
-**Live Application:** [https://lineapeerswatchersmap.netlify.app/](https://lineapeerswatchersmap.netlify.app/)
+**Live application:** [https://lineapeerswatchersmap.netlify.app/](https://lineapeerswatchersmap.netlify.app/)
 
-## Project Overview
+## Overview
 
-This project provides a dynamic visualization of Linea mainnet peer nodes distributed across the globe. It features an interactive map displaying node locations, client types, and network statistics. The app now runs frontend-only (Vue 3 + Vite); data is loaded from enriched JSON snapshots placed in `ui/public`.
+This project shows the Linea mainnet peer nodes on a world map. It shows the node locations, the client types, and network statistics.
 
-## Key Features
+The app is frontend-only (Vue 3 + Vite). It loads data from enriched JSON snapshots in `ui/public`. It does not need a backend at runtime.
 
-* **Interactive Map:** Displays Linea peer nodes on a world map (Leaflet).
-* **Node Information:** Client type and geo (from IP enrichment).
-* **Data Layers:** Marker clusters + heatmap.
-* **Network Statistics:** Totals, client distribution, country distribution.
-* **Static Data:** Served from `ui/public/*.json` (no backend required).
-* **Theme:** Dark/light toggle.
+## Features
 
-## Tech Stack
+* **Interactive map:** Shows peer nodes on a world map (Leaflet).
+* **Node information:** Client type and location (from IP enrichment).
+* **Data layers:** Marker clusters and a heatmap.
+* **Network statistics:** Total peers, countries, clients, client distribution, and location distribution.
+* **Static data:** Served from `ui/public/*.json`.
+* **Theme:** Dark and light basemaps.
 
-**Frontend (UI):**
+## Tech stack
+
+**Frontend (`ui/`):**
+
 * **Framework:** Vue 3 (Composition API with `<script setup>`)
-* **Build Tool:** Vite
-* **Mapping:** Leaflet.js, `leaflet.markercluster`, `leaflet.heat`
-* **Charts:** Chart.js (via `vue-chartjs`)
-* **Styling:** CSS + Tailwind v4 imports
+* **Build tool:** Vite
+* **Map:** Leaflet.js, `leaflet.markercluster`, `leaflet.heat`
+* **Charts:** Chart.js (with `vue-chartjs`)
+* **Styles:** CSS and Tailwind v4
 
-**Data prep (CLI):**
-* Node.js scripts to enrich raw `admin_peers` snapshots into JSON used by the UI.
+**Data preparation (`backend/`):**
 
-## Data Flow / Enrichment
+* Node.js scripts that enrich raw `admin_peers` snapshots into the JSON that the UI uses.
 
-1) Get raw peers from your node (`admin_peers` RPC) or `admin_nodeInfo` for a single node.
-2) Run the enrichment script to normalize and geo-tag:
-   * Script: `backend/process-peers.js`
-   * Usage: `node backend/process-peers.js <input_raw.json> <output_enriched.json>`
-   * Steps: filter private IPs, dedupe by enode, parse client name/version, batch geolocate via `ip-api.com`, emit `ip, client, clientName, clientVersion, enode, country, region, city, lat, lon`.
-3) Optional: merge multiple enriched files (e.g., Besu + Erigon) into one combined snapshot placed in `ui/public/`.
-4) The UI loads the chosen JSON from `ui/public` (see `ui/src/utils/constants.js` for endpoints).
+## Basemap tiles
 
-Live WebSocket data from `ethstats.linea.build` is currently not required for the hosted build; the map runs from static snapshots.
+The tile URLs are in `MAP_CONFIG.tileUrls` in `ui/src/utils/constants.js`.
 
-## Setup and Running Locally
+| Theme | Provider | API key |
+|-------|----------|---------|
+| Dark (default) | Esri `World_Dark_Gray_Base` | Not necessary |
+| Light | OpenStreetMap | Not necessary |
+
+The app used CARTO `dark_all` tiles before. CARTO now requires an API key. Without a key, CARTO sends tiles with an "API KEY REQUIRED" watermark, and the map is not visible.
+
+If you change the provider, also update `MAP_CONFIG.tileAttribution`. The provider terms require the attribution.
+
+## Data flow
+
+1. Get the raw peers from your node with the `admin_peers` RPC (or `admin_nodeInfo` for one node).
+2. Run the enrichment script to normalize the data and add location data:
+   ```bash
+   node backend/process-peers.js <input_raw.json> <output_enriched.json>
+   ```
+   The script does these steps:
+   * Removes private IPs.
+   * Removes duplicate enodes.
+   * Parses the client name and version.
+   * Gets the location of each IP in batches from `ip-api.com`.
+   * Writes `ip, client, clientName, clientVersion, enode, country, region, city, lat, lon`.
+3. Optional: Merge many enriched files (for example, Besu and Erigon) into one snapshot. Put it in `ui/public/`.
+4. Set the snapshot file in `API_ENDPOINTS.staticNodes` in `ui/src/utils/constants.js`. The current file is `peers_erigon_merged.json`.
+
+To load the JSON from a different host, set `VITE_API_BASE_URL`.
+
+## Run locally
 
 ### Prerequisites
 
-*   Node.js (version 18.x or later recommended)
-*   npm (usually comes with Node.js)
+* Node.js 18 or later
+* npm
 
-### Frontend (UI)
+### Start the UI
 
-1.  Navigate to the `ui` directory:
-    ```bash
-    cd ui
-    ```
-2.  Install dependencies:
-    ```bash
-    npm install
-    ```
-3.  Start the Vite development server (usually on `http://localhost:5173`):
-    ```bash
-    npm run dev
-    ```
-4.  Open your browser to the address provided by Vite.
+```bash
+cd ui
+```
 
-## Project Structure (Simplified)
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+Open the URL that Vite shows (usually `http://localhost:5173`).
+
+### Build for production
+
+```bash
+npm run build
+```
+
+Vite writes the build to `ui/dist`.
+
+## Project structure
 
 ```
-lineanodemap/
+.
 ├── backend/
-│   ├── controllers/    # Request handlers
-│   ├── data/           # Static data files (e.g., enriched_static_nodes.json)
-│   ├── routes/         # API route definitions
-│   ├── config/         # Configuration files
-│   ├── index.js        # Backend server entry point
-│   └── liveNodesState.js # Manages WebSocket connection and live node data
+│   ├── process-peers.js   # Enrich raw admin_peers data (main script)
+│   ├── enrich-peers.js    # Alternative enrichment script
+│   ├── data/              # Data files
+│   ├── controllers/       # Legacy API (not used by the hosted app)
+│   ├── routes/            # Legacy API (not used by the hosted app)
+│   ├── config/
+│   ├── index.js           # Legacy server entry point
+│   ├── liveNodesState.js  # Legacy ethstats WebSocket client
 │   └── package.json
-└── ui/
-    ├── public/         # Static assets
-    ├── src/
-    │   ├── assets/     # CSS, images
-    │   ├── components/ # Vue components (MapView, charts, etc.)
-    │   ├── composables/ # Reusable Vue Composition API functions (useMap, useNodes)
-    │   ├── views/      # Main page views (Dashboard.vue)
-    │   ├── utils/      # Utility functions, constants
-    │   ├── App.vue     # Root Vue component
-    │   └── main.js     # Frontend entry point
-    ├── index.html
-    └── package.json
+├── ui/
+│   ├── public/            # JSON snapshots, client icons, SEO files
+│   ├── src/
+│   │   ├── components/    # MapView, client and location charts
+│   │   ├── composables/   # useMap, useNodes
+│   │   ├── utils/         # constants.js, helpers.js
+│   │   ├── views/         # Dashboard.vue
+│   │   ├── App.vue
+│   │   └── main.js
+│   ├── index.html
+│   └── package.json
 └── README.md
 ```
-
-*(This README was enhanced with the help of an AI assistant.)*
-
-# Vue 3 + Vite
-
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
-
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
