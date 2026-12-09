@@ -5,7 +5,11 @@
 import fs from 'fs'
 import fetch from 'node-fetch'
 
-const [, , inputPath = 'peers.json', outputPath = 'ui/public/peers_new.json'] = process.argv
+const [, , inputPath, outputPath] = process.argv
+if (!inputPath || !outputPath) {
+  console.error('Usage: node backend/process-peers.js <input_raw.json> <output_enriched.json>')
+  process.exit(1)
+}
 
 const CLIENT_PARSE = (clientStr = '') => {
   const lower = clientStr.toLowerCase()
