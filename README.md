@@ -62,7 +62,7 @@ If you change the provider, also update `MAP_CONFIG.tileAttribution`. The provid
    ```bash
    node backend/sanitize-peers.js <input_enriched.json> ui/public/<snapshot>.json
    ```
-   The script keeps one entry for each IP. Then it removes the IP and the enode, and keeps only the client and location fields.
+   The script keeps one entry for each IP. Then it removes the IP and the enode, and keeps only the client name, client version and location fields.
 5. Set the snapshot file in `API_ENDPOINTS.staticNodes` in `ui/src/utils/constants.js`. The current file is `peers_erigon_merged.json`.
 
 Vite serves all files in `ui/public/` to the public. Put only sanitized snapshots there.

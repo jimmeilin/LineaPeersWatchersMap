@@ -1,6 +1,5 @@
 [
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Germany",
@@ -10,7 +9,6 @@
     "lon": 11.0191
   },
   {
-    "client": "Geth/v1.13.14-stable-2bd6bd01/linux-amd64/go1.21.8",
     "clientName": "Geth",
     "clientVersion": "v1.13.14-stable-2bd6bd01",
     "country": "United States",
@@ -20,7 +18,6 @@
     "lon": -77.4874
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "The Netherlands",
@@ -30,7 +27,6 @@
     "lon": 4.4825
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Germany",
@@ -40,7 +36,6 @@
     "lon": 8.07958
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Germany",
@@ -50,7 +45,6 @@
     "lon": 12.3649
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "United States",
@@ -60,7 +54,6 @@
     "lon": -77.539
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -70,9 +63,8 @@
     "lon": -77.3592
   },
   {
-    "client": "besu/linea-besu-edge-ap-southeast-1-0/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
-    "clientVersion": "linea-besu-edge-ap-southeast-1-0",
+    "clientVersion": "v25.11.0-linea4.2",
     "country": "Singapore",
     "region": "Central Singapore",
     "city": "Singapore",
@@ -80,7 +72,6 @@
     "lon": 103.851
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "The Netherlands",
@@ -90,7 +81,6 @@
     "lon": 4.8975
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -100,7 +90,6 @@
     "lon": -87.6305
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "Japan",
@@ -110,7 +99,6 @@
     "lon": 139.73
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -120,7 +108,6 @@
     "lon": -95.9998
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Germany",
@@ -130,7 +117,6 @@
     "lon": 8.07958
   },
   {
-    "client": "erigon/v2.61.3-76181961/linux-amd64/go1.22.12",
     "clientName": "Erigon",
     "clientVersion": "v2.61.3-76181961",
     "country": "Singapore",
@@ -140,7 +126,6 @@
     "lon": 103.849
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "United States",
@@ -150,7 +135,6 @@
     "lon": -77.7953
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Singapore",
@@ -160,7 +144,6 @@
     "lon": 103.798
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -170,7 +153,6 @@
     "lon": -77.4874
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "Japan",
@@ -180,7 +162,6 @@
     "lon": 139.73
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "The Netherlands",
@@ -190,7 +171,6 @@
     "lon": 4.8913
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -200,7 +180,6 @@
     "lon": -77.4874
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Germany",
@@ -210,7 +189,6 @@
     "lon": 13.405
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "United Kingdom",
@@ -220,7 +198,6 @@
     "lon": -2.1536
   },
   {
-    "client": "Geth/v1.16.5-stable-dd39abb1/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-dd39abb1",
     "country": "Finland",
@@ -230,7 +207,6 @@
     "lon": 24.9347
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Germany",
@@ -240,7 +216,6 @@
     "lon": 12.3649
   },
   {
-    "client": "Geth/v1.13.14-stable-2bd6bd01/linux-amd64/go1.21.8",
     "clientName": "Geth",
     "clientVersion": "v1.13.14-stable-2bd6bd01",
     "country": "United States",
@@ -250,7 +225,6 @@
     "lon": -77.4874
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -260,7 +234,6 @@
     "lon": -77.4874
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "United States",
@@ -270,7 +243,6 @@
     "lon": -77.539
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.10",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -280,7 +252,6 @@
     "lon": -84.8247
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Finland",
@@ -290,7 +261,6 @@
     "lon": 24.9347
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Finland",
@@ -300,7 +270,6 @@
     "lon": 24.9347
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -310,7 +279,6 @@
     "lon": -77.4874
   },
   {
-    "client": "Geth/v1.16.7-stable-3f23560a/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-3f23560a",
     "country": "United States",
@@ -320,7 +288,6 @@
     "lon": -122.2893
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -330,7 +297,6 @@
     "lon": -77.539
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Japan",
@@ -340,7 +306,6 @@
     "lon": 139.692
   },
   {
-    "client": "Geth/v1.12.0-stable-e501b3b0/linux-amd64/go1.20.3",
     "clientName": "Geth",
     "clientVersion": "v1.12.0-stable-e501b3b0",
     "country": "Germany",
@@ -350,7 +315,6 @@
     "lon": 8.68213
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -360,7 +324,6 @@
     "lon": -77.4874
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -370,7 +333,6 @@
     "lon": -77.3429
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "United States",
@@ -380,7 +342,6 @@
     "lon": -122.676
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -390,17 +351,15 @@
     "lon": -121.8916
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Czechia",
-    "region": "Kraj Vysočina",
-    "city": "Měřín",
+    "region": "Kraj Vyso\u010dina",
+    "city": "M\u011b\u0159\u00edn",
     "lat": 49.3901,
     "lon": 15.8843
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/windows-amd64/go1.25.1",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "United States",
@@ -410,7 +369,6 @@
     "lon": -82.4948
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "United States",
@@ -420,7 +378,6 @@
     "lon": -77.539
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Germany",
@@ -430,7 +387,6 @@
     "lon": 8.6693
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/windows-amd64/go1.25.1",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "United States",
@@ -440,7 +396,6 @@
     "lon": -82.4948
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "Germany",
@@ -450,7 +405,6 @@
     "lon": 12.3649
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "Germany",
@@ -460,7 +414,6 @@
     "lon": 8.747
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -470,7 +423,6 @@
     "lon": -77.4874
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.25.1",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "Hong Kong",
@@ -480,7 +432,6 @@
     "lon": 114.169
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -490,7 +441,6 @@
     "lon": -77.4874
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Sweden",
@@ -500,7 +450,6 @@
     "lon": 18.0686
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Germany",
@@ -510,7 +459,6 @@
     "lon": 8.35696
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Japan",
@@ -520,9 +468,8 @@
     "lon": 139.6899
   },
   {
-    "client": "besu/linea-besu-edge-us-east-2-new-0/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
-    "clientVersion": "linea-besu-edge-us-east-2-new-0",
+    "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
     "region": "Ohio",
     "city": "Dublin",
@@ -530,7 +477,6 @@
     "lon": -83.1141
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Finland",
@@ -540,7 +486,6 @@
     "lon": 24.9347
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Finland",
@@ -550,7 +495,6 @@
     "lon": 24.9347
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Germany",
@@ -560,7 +504,6 @@
     "lon": 8.6693
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Germany",
@@ -570,7 +513,6 @@
     "lon": 12.3649
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -580,7 +522,6 @@
     "lon": -83.1141
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Finland",
@@ -590,7 +531,6 @@
     "lon": 24.9347
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Germany",
@@ -600,7 +540,6 @@
     "lon": 12.3649
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -610,7 +549,6 @@
     "lon": -81.5353
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Ireland",
@@ -620,7 +558,6 @@
     "lon": -6.26031
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Israel",
@@ -630,7 +567,6 @@
     "lon": 34.988
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Germany",
@@ -640,7 +576,6 @@
     "lon": 12.3649
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Germany",
@@ -650,7 +585,6 @@
     "lon": 12.3649
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -660,7 +594,6 @@
     "lon": -77.4874
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -670,7 +603,6 @@
     "lon": -96.797
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -680,7 +612,6 @@
     "lon": -77.4874
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -690,7 +621,6 @@
     "lon": -77.4874
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "United States",
@@ -700,7 +630,6 @@
     "lon": -74
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/windows-amd64/go1.25.1",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "United States",
@@ -710,7 +639,6 @@
     "lon": -82.4948
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Germany",
@@ -720,7 +648,6 @@
     "lon": 12.3649
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -730,7 +657,6 @@
     "lon": -77.4874
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -740,7 +666,6 @@
     "lon": -77.4874
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Ireland",
@@ -750,7 +675,6 @@
     "lon": -8.493
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "United States",
@@ -760,7 +684,6 @@
     "lon": -118.244
   },
   {
-    "client": "besu/v25.11.0-linea4.2/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.2",
     "country": "Germany",
@@ -770,7 +693,6 @@
     "lon": 12.3649
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Germany",
@@ -780,7 +702,6 @@
     "lon": 8.68213
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "Norway",
@@ -790,7 +711,6 @@
     "lon": 10.752
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "Germany",
@@ -800,7 +720,6 @@
     "lon": 12.3649
   },
   {
-    "client": "besu/v25.11.0-linea4.1/linux-x86_64/openjdk-java-21",
     "clientName": "Besu",
     "clientVersion": "v25.11.0-linea4.1",
     "country": "The Netherlands",
@@ -810,7 +729,6 @@
     "lon": 4.66555
   },
   {
-    "client": "Geth/v1.16.5-stable-dd39abb1/linux-amd64/go1.24.0",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-dd39abb1",
     "country": "Germany",
@@ -820,7 +738,6 @@
     "lon": 12.3649
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.25.4",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "Germany",
@@ -830,7 +747,6 @@
     "lon": 12.3649
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "Germany",
@@ -840,7 +756,6 @@
     "lon": 8.747
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "United States",
@@ -850,7 +765,6 @@
     "lon": -77.539
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.25.3",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "United Kingdom",
@@ -860,7 +774,6 @@
     "lon": -0.127586
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.10",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "United States",
@@ -870,7 +783,6 @@
     "lon": -77.4269
   },
   {
-    "client": "Geth/v1.16.7-stable-b9f3a3d9/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.7-stable-b9f3a3d9",
     "country": "United States",
@@ -880,7 +792,6 @@
     "lon": -112.0748
   },
   {
-    "client": "Geth/v1.16.5-stable-737ffd1b/linux-amd64/go1.24.9",
     "clientName": "Geth",
     "clientVersion": "v1.16.5-stable-737ffd1b",
     "country": "Germany",
@@ -890,7 +801,6 @@
     "lon": 12.3649
   },
   {
-    "client": "erigon/v3.3.0-a0c55b44/linux-amd64/go1.24.11",
     "clientName": "Erigon",
     "clientVersion": "v3.3.0-a0c55b44",
     "country": "Sweden",
