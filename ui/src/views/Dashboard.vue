@@ -90,13 +90,13 @@
           <span class="footer__meta">Monthly snapshot via admin_peers</span>
         </div>
         <div class="footer__links">
-          <a class="footer__icon-link" href="https://github.com/Othryades/lineanodemap" target="_blank" rel="noopener" aria-label="GitHub">
-            <img class="footer__icon" src="/github-mark-white.svg" alt="GitHub">
-          </a>
-          <span class="footer__separator">•</span>
           <a href="https://linea.build" target="_blank" rel="noopener">Linea</a>
           <span class="footer__separator">•</span>
           <a href="https://docs.linea.build/developers/guides/run-a-node" target="_blank" rel="noopener">Run a node</a>
+          <span class="footer__separator">•</span>
+          <a class="footer__icon-link" href="https://github.com/Othryades/lineanodemap" target="_blank" rel="noopener" aria-label="GitHub">
+            <img class="footer__icon" src="/github-mark-white.svg" alt="GitHub">
+          </a>
         </div>
       </div>
     </footer>
