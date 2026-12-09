@@ -1,4 +1,4 @@
-# Linea Mainnet Peers Watcher Map
+# Linea Mainnet Peers Watcher Map (Unofficial, Data from 2025)
 
 **Live Application:** [https://lineapeerswatchersmap.netlify.app/](https://lineapeerswatchersmap.netlify.app/)
 
