@@ -4,7 +4,11 @@ export const MAP_CONFIG = {
   heatmapMaxZoom: 8,
   tileUrls: {
     light: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
-    dark: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
+    dark: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}'
+  },
+  tileAttribution: {
+    light: '&copy; OpenStreetMap contributors',
+    dark: 'Tiles &copy; Esri'
   }
 }
 

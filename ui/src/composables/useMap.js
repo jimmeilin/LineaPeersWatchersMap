@@ -18,6 +18,9 @@ export function useMap(props) {
   const tileUrl = computed(() =>
     props.dark ? MAP_CONFIG.tileUrls.dark : MAP_CONFIG.tileUrls.light
   )
+  const tileAttribution = computed(() =>
+    props.dark ? MAP_CONFIG.tileAttribution.dark : MAP_CONFIG.tileAttribution.light
+  )
 
   const createClusterGroup = (color) => {
     return L.markerClusterGroup({
@@ -47,7 +50,7 @@ export function useMap(props) {
     mapInstance.value = L.map('map', { maxZoom: MAP_CONFIG.maxZoom })
       .setView(MAP_CONFIG.center, 2)
     
-    L.tileLayer(tileUrl.value).addTo(mapInstance.value)
+    L.tileLayer(tileUrl.value, { attribution: tileAttribution.value }).addTo(mapInstance.value)
     
     // Initialize clusters
     staticMarkerCluster.value = createClusterGroup('rgb(104 66 202 / 74%)')
@@ -69,7 +72,7 @@ export function useMap(props) {
       mapInstance.value.eachLayer(layer => {
         if (layer instanceof L.TileLayer) mapInstance.value.removeLayer(layer)
       })
-      L.tileLayer(tileUrl.value).addTo(mapInstance.value)
+      L.tileLayer(tileUrl.value, { attribution: tileAttribution.value }).addTo(mapInstance.value)
     } catch (err) {
       console.error('Error updating map theme:', err)
     }
